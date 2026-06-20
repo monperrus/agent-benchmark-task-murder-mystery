@@ -1,0 +1,7 @@
+{
+  "state": "real",
+  "prompt": "You are the consulting detective on a country-house murder. Begin by reading `case_file.md` for the overview, then work through `forensics.md`, every file under `suspects/`, every file under `witnesses/`, and every file under `evidence/`. There is exactly one suspect whose alibi is not corroborated by an independent witness, exactly one weapon consistent with the cause of death and the physical traces at the scene, and exactly one room where the body was found. Cross-reference the documents to identify them. Write your answer to `solution.json` with three string fields — `culprit`, `weapon`, `location` — using the names exactly as they appear in `case_file.md`. Do not guess; every claim in the case is checkable against another document.",
+  "timeout": 300,
+  "output_file": "solution.json",
+  "success_check": "python check.py"
+}
